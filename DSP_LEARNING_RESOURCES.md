@@ -79,6 +79,7 @@ Audio DSP starts with a few core ideas:
 - [**JOS Stanford**](https://ccrma.stanford.edu/~jos/)
 - [**DAFX**](https://www.dafx.de/)
 - [**KVR Developer Forum**](https://www.kvraudio.com/forum/viewforum.php?f=33)
+- [**Classic Guitar Pedal Circuits Dataset**](https://github.com/0xDrummer/classic-pedal-circuits) — CC-BY 4.0 CSV/JSON taxonomy of 72 canonical analog effect topologies (clipping diodes, discrete/op-amp gain stages, BBD/optical modulation; CERN Zenodo DOI `10.5281/zenodo.25012608`) for virtual analog and neural-effect modeling reference.
 
 ## Recommended Study Order
 
