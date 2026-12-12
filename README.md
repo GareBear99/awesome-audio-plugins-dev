@@ -231,6 +231,8 @@ See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 - [**Marvel GEQ**](LINK_PAGES/marvel-geq.md) — Linear-phase 16-band graphic EQ. [Official site / repo](https://www.voxengo.com/product/marvelgeq/)
 - [**ReaEQ**](LINK_PAGES/reaeq.md) — Unlimited-band parametric EQ from Cockos. [Official site / repo](https://www.reaper.fm/reaplugs/)
 - [**Band Practice**](https://fatberrydsp.com/plugins/band-practice) — Free 24-band static EQ with ten filter shapes and Zero Latency, Natural Phase and Linear Phase modes. Windows VST3 and Mac VST3/AU. [Official site / repo](https://fatberrydsp.com/plugins/band-practice)
+- [**VD Tube EQ**](https://vd-audio-plugins.netlify.app/free-eq.html?src=gb#tube-eq) — Free model of a passive tube program EQ: low boost and cut on the same frequency, high boost with bandwidth, high-cut shelf. Mac AU/VST3/AAX, Windows VST3/AAX. [Official site / repo](https://github.com/vadzaa-jpg/vd-audio-downloads/releases/tag/free-eq-1.0.4)
+- [**VD Mid Tube EQ**](https://vd-audio-plugins.netlify.app/free-eq.html?src=gb#mid-tube-eq) — Free model of a passive tube midrange EQ with three bands (low-mid boost, mid dip, high-mid boost). Mac AU/VST3/AAX, Windows VST3/AAX. [Official site / repo](https://github.com/vadzaa-jpg/vd-audio-downloads/releases/tag/free-eq-1.0.4)
 
 ## Synthesizers
 
