@@ -113,7 +113,7 @@ These are development-stage projects. Replace placeholders once compiled UI scre
 | File | Source |
 |------|--------|
 | tal-filter-2.png | https://www.kvraudio.com/product/tal-filter-ii-by-tal-software — product image (TAL no longer lists it) |
-| hy-filter4-free.png | https://hy-plugins.com/product/hy-filter4/ — product image |
+| hy-filter4-free.png | https://www.kvraudio.com/product/hy-filter4-by-hy-plugins/details — product image |
 | morph-eq.png | https://www.minimal.audio/products/morph-eq — product image (Minimal Audio, not Kilohearts) |
 
 ## Utility / Metering

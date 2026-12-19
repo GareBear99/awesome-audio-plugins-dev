@@ -35,7 +35,7 @@ Hub repository: [TizWildinEntertainmentHUB](https://github.com/GareBear99/TizWil
 
 ## Equalizers
 
-- [FreeEQ8](freeeq8-2.md) — Free open-source 8-band parametric EQ with dynamic EQ, match EQ, linear phase, and spectrum analyzer.
+- [FreeEQ8](freeeq8.md) — Free open-source 8-band parametric EQ with dynamic EQ, match EQ, linear phase, and spectrum analyzer.
 - [TDR Nova](tdr-nova.md) — Dynamic parametric EQ with sidechain.
 - [TDR SlickEQ](tdr-slickeq.md) — Musical 3-band mixing EQ with saturation and output-stage models.
 - [MEqualizer](mequalizer.md) — General-purpose parametric EQ.

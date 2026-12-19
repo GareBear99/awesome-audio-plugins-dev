@@ -1,0 +1,19 @@
+name: Broken link
+description: Report a dead or moved link in the list
+title: "[broken-link] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Replacement URL (if known)
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

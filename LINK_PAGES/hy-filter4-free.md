@@ -28,5 +28,5 @@ This page gives readers a cleaner handoff from the main list to deeper evaluatio
 
 ## Official link
 
-- **Website / repo:** [https://hy-plugins.com/product/hy-filter4/](https://hy-plugins.com/product/hy-filter4/)
+- **Website / repo:** [https://www.kvraudio.com/product/hy-filter4-by-hy-plugins/details](https://www.kvraudio.com/product/hy-filter4-by-hy-plugins/details)
 

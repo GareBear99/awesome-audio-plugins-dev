@@ -168,12 +168,17 @@ A project does **not** belong here just because it exists.
 
 A growing ecosystem of experimental audio plugins, DSP tools, synth projects, and sound resources centered around open-source distribution, plugin development, and creator-facing tooling. Live dashboard: [garebear99.github.io/TizWildinEntertainmentHUB](https://garebear99.github.io/TizWildinEntertainmentHUB/).
 
+> **itch Winter Sale 2026:** 18 asset packs, all for $6.50, ends Jan 5 — [itch.io/s/233015/winter-sale-2026](https://itch.io/s/233015/winter-sale-2026).
+
 #### 🥇 Flagship
 | Project | Summary |
 |---|---|
-| [**FreeEQ8**](LINK_PAGES/freeeq8.md) | Free open-source 8-band parametric EQ with dynamic EQ, linear phase, match EQ, per-band drive, M/S support, oversampling, and spectrum analysis · [Official site / repo](https://github.com/GareBear99/FreeEQ8) |
+| [**FreeEQ8**](LINK_PAGES/freeeq8.md) | Free open-source 8-band parametric EQ (JUCE, VST3/AU, GPL-3.0) — see the repo for the current verified feature set · [Official site / repo](https://github.com/GareBear99/FreeEQ8) |
 | [**FreeVox8**](LINK_PAGES/freevox8.md) | Spectral vocoder, ghost resynthesis, and dynamic spectral masking plugin path for vocals, synths, drums, alien choirs, playable frozen textures, and experimental sound design · [Official site / repo](https://github.com/GareBear99/FreeVox8) |
-| [**Therum**](LINK_PAGES/therum.md) | Free wavetable synth project · [Official site / repo](https://github.com/GareBear99/Therum_JUCE-Plugin) |
+| [**Therum**](LINK_PAGES/therum.md) | Wavetable synth in active development — editor not yet verified in Ableton Live (AU/VST3); treat as work in progress · [Official site / repo](https://github.com/GareBear99/Therum_JUCE-Plugin) |
+| **ProEQ8** | Commercial 24-band sibling of FreeEQ8, in development — payments not live yet · [TizWildin Entertainment HUB](https://garebear99.github.io/TizWildinEntertainmentHUB/) |
+| [**Vox8**](https://github.com/GareBear99/Vox8) | Vocal processing plugin project (deeper/gated sibling of FreeVox8), in development · [Official site / repo](https://github.com/GareBear99/Vox8) |
+| [**ARC Audio Bench**](https://github.com/GareBear99/ARC-AudioBench) | Audio plugin testing/benchmarking bench used to verify the plugins above · [Official site / repo](https://github.com/GareBear99/ARC-AudioBench) |
 
 #### 🎹 Instruments
 | Project | Summary |
@@ -222,7 +227,7 @@ A growing ecosystem of experimental audio plugins, DSP tools, synth projects, an
 
 See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 
-- [**FreeEQ8**](LINK_PAGES/freeeq8.md) — Free open-source 8-band parametric EQ with dynamic EQ, match EQ, linear phase, and spectrum analyzer. [Official site / repo](https://github.com/GareBear99/FreeEQ8)
+- [**FreeEQ8**](LINK_PAGES/freeeq8.md) — Free open-source 8-band parametric EQ (JUCE, VST3/AU, GPL-3.0) — see the repo for the current verified feature set. [Official site / repo](https://github.com/GareBear99/FreeEQ8)
 - [**TDR Nova**](LINK_PAGES/tdr-nova.md) — Dynamic parametric EQ with sidechain. [Official site / repo](https://www.tokyodawn.net/tdr-nova/)
 - [**TDR SlickEQ**](LINK_PAGES/tdr-slickeq.md) — Musical 3-band mixing EQ with saturation and output-stage models. [Official site / repo](https://www.tokyodawn.net/tdr-slickeq/)
 - [**MEqualizer**](LINK_PAGES/mequalizer.md) — General-purpose parametric EQ. [Official site / repo](https://www.meldaproduction.com/MEqualizer)
@@ -302,7 +307,7 @@ See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 ## Filters
 
 - [**TAL-Filter-2**](LINK_PAGES/tal-filter-2.md) — Host-synced filter with tempo-synced modulation. [Official site / repo](https://www.kvraudio.com/product/tal-filter-ii-by-tal-software)
-- [**HY-Filter4 Free**](LINK_PAGES/hy-filter4-free.md) — Multi-mode filter with visualization. [Official site / repo](https://hy-plugins.com/product/hy-filter4/)
+- [**HY-Filter4 Free**](LINK_PAGES/hy-filter4-free.md) — Multi-mode filter with visualization. [Official site / repo](https://www.kvraudio.com/product/hy-filter4-by-hy-plugins/details)
 - [**Morph EQ**](LINK_PAGES/morph-eq.md) — Morphing parametric EQ and filter tool (Minimal Audio). [Official site / repo](https://www.minimal.audio/products/morph-eq)
 
 ## Utility / Metering
@@ -314,7 +319,7 @@ See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 - [**HOFA 4U Meter**](LINK_PAGES/hofa-4u-meter.md) — Level, correlation, and goniometer meters. [Official site / repo](https://hofa-plugins.de/en/plugins/4u/)
 - [**dpMeter5**](LINK_PAGES/dpmeter5.md) — Multichannel meter with RMS, LUFS, and true peak. [Official site / repo](https://www.tb-software.com/TBProAudio/dpmeter5.html)
 - [**MiniMeters**](LINK_PAGES/minimeters.md) — Standalone or plugin-style metering tools. [Official site / repo](https://www.minimeters.app/)
-- [**AudioLens**](https://github.com/SimZhou/vscode-audiolens) — VS Code extension for inspecting recorded audio with waveforms, spectrograms and measurements. [Official site / repo](https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens)
+- [**AudioLens**](https://github.com/SimZhou/vscode-audiolens) — VS Code extension for inspecting recorded audio with waveforms, spectrograms and measurements. [Official site / repo](https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens) · [Open VSX](https://open-vsx.org/extension/simzhou/audiolens)
 
 ## Open-Source DSP Plugins
 

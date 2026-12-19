@@ -1,0 +1,38 @@
+name: Link submission
+description: Suggest a plugin, tool, or resource for the list
+title: "[link] "
+labels: ["link-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      description: The project's own site or repository — not a mirror or download aggregator.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Equalizers
+        - Synthesizers
+        - Effects
+        - Frameworks and APIs
+        - Learning resources
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: One or two sentences. Note price/license and supported formats/platforms.
+    validations:
+      required: true
