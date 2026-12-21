@@ -132,7 +132,7 @@ Everything below has been reviewed and published into the main list.
 | **VF-PlexLab** | VocalForge PersonaPlex Lab — JUCE plugin + backend + HTML tester for voice-conditioned vocal asset generation |
 | **PAP-Forge-Audio** | Procedural Autonomous Plugins runtime for generating, branching, and validating plugin projects from natural-language sound intent |
 
-### Equalizers — 9 entries
+### Equalizers — 11 entries
 
 | Entry | Description |
 |-------|-------------|
@@ -145,6 +145,8 @@ Everything below has been reviewed and published into the main list.
 | **Marvel GEQ** | Linear-phase 16-band graphic EQ. |
 | **ReaEQ** | Unlimited-band parametric EQ from Cockos. |
 | **Band Practice** | Free 24-band static EQ with ten filter shapes and Zero Latency, Natural Phase and Linear Phase modes. Windows VST3 and Mac VST3/AU. |
+| **VD Tube EQ** | Free model of a passive tube program EQ: low boost and cut on the same frequency, high boost with bandwidth, high-cut shelf. Mac AU/VST3/AAX, Windows VST3/AAX. |
+| **VD Mid Tube EQ** | Free model of a passive tube midrange EQ with three bands (low-mid boost, mid dip, high-mid boost). Mac AU/VST3/AAX, Windows VST3/AAX. |
 
 ### Synthesizers — 9 entries
 
@@ -322,7 +324,7 @@ _VF-PlexLab and PAP-Forge-Audio are also in Featured ecosystem (Experimental); S
 
 ---
 
-**Total accepted entries: 117**
+**Total accepted entries: 119**
 ## Related pages
 
 - [README.md](README.md) — main list

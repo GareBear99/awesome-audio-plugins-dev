@@ -8,13 +8,13 @@ It is intentionally honest:
 
 ## Current status
 
-- **Approved and published in this repository:** **117 entries**
+- **Approved and published in this repository:** **119 entries**
 - **Externally accepted / approved on third-party lists:** **none recorded yet**
 - **Purpose of this file:** act as a public ledger of what is already accepted on the list, and a future tracker for outside submission wins
 
 ## Approved and published in this repository
 
-_Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the May 2026 README growth). Total distinct entries: **117**._
+_Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the May 2026 README growth). Total distinct entries: **119**._
 
 ### Featured ecosystem (20)
 - **FreeEQ8** — Free open-source 8-band parametric EQ with dynamic EQ, linear phase, match EQ, per-band drive, M/S support, oversampling, and spectrum analysis
@@ -38,7 +38,7 @@ _Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the
 - **VF-PlexLab** — VocalForge PersonaPlex Lab — JUCE plugin + backend + HTML tester for voice-conditioned vocal asset generation
 - **PAP-Forge-Audio** — Procedural Autonomous Plugins runtime for generating, branching, and validating plugin projects from natural-language sound intent
 
-### Equalizers (9)
+### Equalizers (11)
 - **FreeEQ8**
 - **TDR Nova**
 - **TDR SlickEQ**
@@ -48,6 +48,8 @@ _Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the
 - **Marvel GEQ**
 - **ReaEQ**
 - **Band Practice**
+- **VD Tube EQ**
+- **VD Mid Tube EQ**
 
 ### Synthesizers (9)
 - **Vital**

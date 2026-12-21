@@ -43,6 +43,8 @@ Hub repository: [TizWildinEntertainmentHUB](https://github.com/GareBear99/TizWil
 - [Blue Cat Triple EQ](blue-cat-triple-eq.md) — Simple 3-band semi-parametric EQ.
 - [Marvel GEQ](marvel-geq.md) — Linear-phase 16-band graphic EQ.
 - [ReaEQ](reaeq.md) — Unlimited-band parametric EQ from Cockos.
+- [VD Tube EQ](vd-tube-eq.md) — Free model of a passive tube program EQ with low boost and cut on the same frequency.
+- [VD Mid Tube EQ](vd-mid-tube-eq.md) — Free model of a passive tube midrange EQ with two peaks and a dip.
 
 ## Synthesizers
 
