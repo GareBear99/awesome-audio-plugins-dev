@@ -8,13 +8,13 @@ It is intentionally honest:
 
 ## Current status
 
-- **Approved and published in this repository:** **119 entries**
+- **Approved and published in this repository:** **122 entries**
 - **Externally accepted / approved on third-party lists:** **none recorded yet**
 - **Purpose of this file:** act as a public ledger of what is already accepted on the list, and a future tracker for outside submission wins
 
 ## Approved and published in this repository
 
-_Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the May 2026 README growth). Total distinct entries: **119**._
+_Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the May 2026 README growth). Total distinct entries: **122**._
 
 ### Featured ecosystem (20)
 - **FreeEQ8** — Free open-source 8-band parametric EQ with dynamic EQ, linear phase, match EQ, per-band drive, M/S support, oversampling, and spectrum analysis
@@ -51,7 +51,7 @@ _Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the
 - **VD Tube EQ**
 - **VD Mid Tube EQ**
 
-### Synthesizers (9)
+### Synthesizers (10)
 - **Vital**
 - **Surge XT**
 - **Dexed**
@@ -61,6 +61,7 @@ _Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the
 - **TAL-NoiseMaker**
 - **Tunefish4**
 - **air**
+- **Tone Forge**
 
 ### Compression (5)
 - **TDR Kotelnikov**
@@ -126,18 +127,20 @@ _Re-synced 2026-11-08 from README.md (was 94 entries — the ledger predated the
 - **MiniMeters**
 - **AudioLens**
 
-### Open-Source DSP Plugins (5)
+### Open-Source DSP Plugins (6)
 - **Airwindows**
+- **Badoom**
 - **Chowdhury DSP**
 - **DISTRHO Ports**
 - **Pakku**
 - **ZL-Audio Plugins**
 
-### Multi-Effect Bundles (4)
+### Multi-Effect Bundles (5)
 - **Kilohearts Essentials**
 - **MeldaProduction MFreeFXBundle**
 - **Audio Damage Free Collection**
 - **Cymatics Free Plugins**
+- **Thump Forge**
 
 ### Plugin Frameworks (5)
 - **JUCE**

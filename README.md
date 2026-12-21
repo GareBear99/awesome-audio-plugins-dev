@@ -250,7 +250,7 @@ See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 - [**TAL-NoiseMaker**](LINK_PAGES/tal-noisemaker.md) — Virtual analog synth with strong preset support. [Official site / repo](https://tal-software.com/products/tal-noisemaker)
 - [**Tunefish4**](LINK_PAGES/tunefish4.md) — Additive synthesizer. [Official site / repo](https://github.com/paynebc/tunefish)
 - [**air**](https://github.com/Planetary-Records/air-synth) — Free, open-source early-alpha rack synth with synthesis, effects, a drum sampler and editable MIDI patterns. Windows VST3. [Official site / repo](https://air.planetary.music/)
-- [**Tone Forge**](https://hannes-software.com/tone-forge/) — Offline virtual modular synthesizer with explicit oscillator, filter, envelope, and stereo effects graph for Windows and Linux (free Community Edition).
+- [**Tone Forge**](LINK_PAGES/tone-forge.md) — Offline virtual modular synthesizer with explicit oscillator, filter, envelope, and stereo effects graph for Windows, Linux, and macOS VST3/AU (free Community Edition; free tier can't save your own patches, Pro $19). [Official site / repo](https://hannes-software.com/tone-forge/)
 
 ## Compression
 
@@ -329,7 +329,7 @@ See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 See the full guide: [OPEN_SOURCE_DSP_PLUGIN_REPOSITORIES.md](OPEN_SOURCE_DSP_PLUGIN_REPOSITORIES.md)
 
 - [**Airwindows**](LINK_PAGES/airwindows.md) — Large collection of experimental audio effects. [Official site / repo](https://github.com/airwindows/airwindows)
-- [**Badoom**](https://github.com/termez19/badoom) — Free, open-source kick drum synth for macOS (VST3, CLAP, standalone): drawn pitch and volume envelopes, saturation, filter, clipper. [Official site / repo](https://github.com/termez19/badoom)
+- [**Badoom**](LINK_PAGES/badoom.md) — Free, open-source kick drum synth for macOS, Apple silicon only (VST3, CLAP, standalone): drawn pitch and volume envelopes, saturation, filter, clipper. [Official site / repo](https://github.com/termez19/badoom)
 - [**Chowdhury DSP**](LINK_PAGES/chowdhury-dsp.md) — Research-driven open-source effects and models. [Official site / repo](https://github.com/Chowdhury-DSP)
 - [**DISTRHO Ports**](LINK_PAGES/distrho-ports.md) — Plugins ported to Linux and LV2 ecosystems. [Official site / repo](https://github.com/DISTRHO/DISTRHO-Ports)
 - [**Pakku**](https://danielalves96.github.io/pakku-vst/) — Free, open-source multiband transient shaper for macOS and Windows. [Official site / repo](https://github.com/danielalves96/pakku-vst)
@@ -341,7 +341,7 @@ See the full guide: [OPEN_SOURCE_DSP_PLUGIN_REPOSITORIES.md](OPEN_SOURCE_DSP_PLU
 - [**MeldaProduction MFreeFXBundle**](LINK_PAGES/meldaproduction-mfreefxbundle.md) — Large free bundle including EQ, compression, reverb, and analysis tools. [Official site / repo](https://www.meldaproduction.com/MFreeFXBundle)
 - [**Audio Damage Free Collection**](LINK_PAGES/audio-damage-free-collection.md) — Free plugins such as Backmask, DreamEater, Dumpster Fire, MISHBY, MouthOfSorrow, and PocketDimension. [Official site / repo](https://www.audiodamage.com/pages/free-and-legacy)
 - [**Cymatics Free Plugins**](LINK_PAGES/cymatics-free-plugins.md) — Free plugin collection including Diablo Lite, Space Lite, Memory, and Deja Vu. [Official site / repo](https://cymatics.fm/pages/free-download-vault)
-- [**Thump Forge**](https://hannes-software.com/thump-forge/) — Offline electric bass amp simulator, 12-module effects rack, 5-string tuner, and Windows VST3 plugin (free Community Edition).
+- [**Thump Forge**](LINK_PAGES/thump-forge.md) — Offline electric bass amp simulator with an 11-of-16-module free effects rack, 5-string tuner, and Windows VST3 plugin (free Community Edition; free tier can't save your own patches, Pro $19). [Official site / repo](https://hannes-software.com/thump-forge/)
 
 ## Plugin Frameworks
 

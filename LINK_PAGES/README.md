@@ -56,6 +56,7 @@ Hub repository: [TizWildinEntertainmentHUB](https://github.com/GareBear99/TizWil
 - [OB-Xd](ob-xd.md) — Oberheim-inspired virtual analog synth.
 - [TAL-NoiseMaker](tal-noisemaker.md) — Virtual analog synth with strong preset support.
 - [Tunefish4](tunefish4.md) — Additive synthesizer.
+- [Tone Forge](tone-forge.md) — Offline virtual modular synthesizer (free Community Edition).
 
 ## Compression
 
@@ -130,6 +131,7 @@ Hub repository: [TizWildinEntertainmentHUB](https://github.com/GareBear99/TizWil
 ## Open-Source DSP Plugins
 
 - [Airwindows](airwindows.md) — Large collection of experimental audio effects.
+- [Badoom](badoom.md) — Free open-source kick drum synth, Apple silicon only.
 - [Chowdhury DSP](chowdhury-dsp.md) — Research-driven open-source effects and models.
 - [DISTRHO Ports](distrho-ports.md) — Plugins ported to Linux and LV2 ecosystems.
 - [ZL-Audio Plugins](zl-audio-plugins.md) — Parametric EQ, compressor, and saturator projects.
@@ -140,6 +142,7 @@ Hub repository: [TizWildinEntertainmentHUB](https://github.com/GareBear99/TizWil
 - [MeldaProduction MFreeFXBundle](meldaproduction-mfreefxbundle.md) — Large free bundle including EQ, compression, reverb, and analysis tools.
 - [Audio Damage Free Collection](audio-damage-free-collection.md) — Free plugins such as Backmask, DreamEater, Dumpster Fire, MISHBY, MouthOfSorrow, and PocketDimension.
 - [Cymatics Free Plugins](cymatics-free-plugins.md) — Free plugin collection including Diablo Lite, Space Lite, Memory, and Deja Vu.
+- [Thump Forge](thump-forge.md) — Offline electric bass amp simulator (free Community Edition).
 
 ## Plugin Frameworks
 

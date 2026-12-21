@@ -148,7 +148,7 @@ Everything below has been reviewed and published into the main list.
 | **VD Tube EQ** | Free model of a passive tube program EQ: low boost and cut on the same frequency, high boost with bandwidth, high-cut shelf. Mac AU/VST3/AAX, Windows VST3/AAX. |
 | **VD Mid Tube EQ** | Free model of a passive tube midrange EQ with three bands (low-mid boost, mid dip, high-mid boost). Mac AU/VST3/AAX, Windows VST3/AAX. |
 
-### Synthesizers — 9 entries
+### Synthesizers — 10 entries
 
 | Entry | Description |
 |-------|-------------|
@@ -161,6 +161,7 @@ Everything below has been reviewed and published into the main list.
 | **TAL-NoiseMaker** | Virtual analog synth with strong preset support. |
 | **Tunefish4** | Additive synthesizer. |
 | **air** | Free, open-source early-alpha rack synth with synthesis, effects, a drum sampler and editable MIDI patterns. Windows VST3. |
+| **Tone Forge** | Offline virtual modular synthesizer with explicit oscillator, filter, envelope, and stereo effects graph for Windows, Linux, and macOS VST3/AU (free Community Edition; free tier can't save your own patches, Pro $19). |
 
 ### Compression — 5 entries
 
@@ -250,17 +251,18 @@ Everything below has been reviewed and published into the main list.
 | **MiniMeters** | Standalone or plugin-style metering tools. |
 | **AudioLens** | VS Code extension for inspecting recorded audio with waveforms, spectrograms and measurements. |
 
-### Open-Source DSP Plugins — 5 entries
+### Open-Source DSP Plugins — 6 entries
 
 | Entry | Description |
 |-------|-------------|
 | **Airwindows** | Large collection of experimental audio effects. |
+| **Badoom** | Free, open-source kick drum synth for macOS, Apple silicon only (VST3, CLAP, standalone): drawn pitch and volume envelopes, saturation, filter, clipper. |
 | **Chowdhury DSP** | Research-driven open-source effects and models. |
 | **DISTRHO Ports** | Plugins ported to Linux and LV2 ecosystems. |
 | **Pakku** | Free, open-source multiband transient shaper for macOS and Windows. |
 | **ZL-Audio Plugins** | Parametric EQ, compressor, and saturator projects. |
 
-### Multi-Effect Bundles — 4 entries
+### Multi-Effect Bundles — 5 entries
 
 | Entry | Description |
 |-------|-------------|
@@ -268,6 +270,7 @@ Everything below has been reviewed and published into the main list.
 | **MeldaProduction MFreeFXBundle** | Large free bundle including EQ, compression, reverb, and analysis tools. |
 | **Audio Damage Free Collection** | Free plugins such as Backmask, DreamEater, Dumpster Fire, MISHBY, MouthOfSorrow, and PocketDimension. |
 | **Cymatics Free Plugins** | Free plugin collection including Diablo Lite, Space Lite, Memory, and Deja Vu. |
+| **Thump Forge** | Offline electric bass amp simulator with an 11-of-16-module free effects rack, 5-string tuner, and Windows VST3 plugin (free Community Edition; free tier can't save your own patches, Pro $19). |
 
 ### Plugin Frameworks — 5 entries
 
@@ -324,7 +327,7 @@ _VF-PlexLab and PAP-Forge-Audio are also in Featured ecosystem (Experimental); S
 
 ---
 
-**Total accepted entries: 119**
+**Total accepted entries: 122**
 ## Related pages
 
 - [README.md](README.md) — main list
