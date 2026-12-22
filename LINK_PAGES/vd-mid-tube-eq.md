@@ -35,4 +35,4 @@ Freeware, not open source. Submitted by the developer. The code was written with
 
 - **Website:** [https://vd-audio-plugins.com/free-eq.html#mid-tube-eq](https://vd-audio-plugins.com/free-eq.html?src=gb#mid-tube-eq)
 - **Measurements:** [https://vd-audio-plugins.com/proof#mid-tube-eq](https://vd-audio-plugins.com/proof#mid-tube-eq)
-- **Downloads (GitHub Releases):** [free-eq-1.0.5](https://github.com/vadzaa-jpg/vd-audio-downloads/releases/tag/free-eq-1.0.5)
+- **Downloads (GitHub Releases):** [latest release](https://github.com/vadzaa-jpg/vd-audio-downloads/releases/latest)
