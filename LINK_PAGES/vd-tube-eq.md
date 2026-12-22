@@ -19,6 +19,7 @@ VD Tube EQ is a free, full version with no demo, no time limit and no account. I
 - High boost at 3–16 kHz with bandwidth from sharp to broad, and a high-cut shelf at 5, 10 or 20 kHz.
 - Mac AU / VST3 / AAX (Apple Silicon and Intel) and Windows VST3 / AAX, plus a standalone app. An early MPC build exists, not yet tested on hardware.
 - Stereo, Dual and M/S modes, A/B comparison, presets, 4x / 8x oversampling with the same latency.
+- New in 1.0.5: a high contrast panel for low vision, dark or light, with large legends and every value in figures. Switching it does not touch the sound.
 
 ## Best for
 
@@ -32,6 +33,6 @@ Freeware, not open source. Submitted by the developer. The code was written with
 
 ## Official link
 
-- **Website:** [https://vd-audio-plugins.netlify.app/free-eq.html#tube-eq](https://vd-audio-plugins.netlify.app/free-eq.html?src=gb#tube-eq)
-- **Measurements:** [https://vd-audio-plugins.netlify.app/proof#tube-eq](https://vd-audio-plugins.netlify.app/proof#tube-eq)
-- **Downloads (GitHub Releases):** [free-eq-1.0.4](https://github.com/vadzaa-jpg/vd-audio-downloads/releases/tag/free-eq-1.0.4)
+- **Website:** [https://vd-audio-plugins.com/free-eq.html#tube-eq](https://vd-audio-plugins.com/free-eq.html?src=gb#tube-eq)
+- **Measurements:** [https://vd-audio-plugins.com/proof#tube-eq](https://vd-audio-plugins.com/proof#tube-eq)
+- **Downloads (GitHub Releases):** [latest release](https://github.com/vadzaa-jpg/vd-audio-downloads/releases/latest)
