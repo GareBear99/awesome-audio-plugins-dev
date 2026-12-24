@@ -362,6 +362,7 @@ See the full guide: [DSP_LEARNING_RESOURCES.md](DSP_LEARNING_RESOURCES.md)
 - [**The Scientist and Engineer's Guide to DSP**](LINK_PAGES/the-scientist-and-engineer-s-guide-to-dsp.md) — Free DSP textbook. [Official site / repo](http://www.dspguide.com/)
 - [**JOS Stanford**](LINK_PAGES/jos-stanford.md) — Julius O. Smith's music DSP resources. [Official site / repo](https://ccrma.stanford.edu/~jos/)
 - [**KVR Developer Forum**](LINK_PAGES/kvr-developer-forum.md) — Plugin-development community. [Official site / repo](https://www.kvraudio.com/forum/viewforum.php?f=33)
+- [**PitchShiftLab**](https://pitchshiftlab.com/) — Free 100% browser-local WASM pitch (±12 semitones, -31.77 cents 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) studio built on Signalsmith Stretch (MIT) AudioWorklet and Web Worker WAV/MP3 export with zero uploads.
 
 ## Free Sample Packs
 
