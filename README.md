@@ -323,6 +323,7 @@ See the full guide: [EQUALIZERS.md](EQUALIZERS.md)
 - [**dpMeter5**](LINK_PAGES/dpmeter5.md) — Multichannel meter with RMS, LUFS, and true peak. [Official site / repo](https://www.tb-software.com/TBProAudio/dpmeter5.html)
 - [**MiniMeters**](LINK_PAGES/minimeters.md) — Standalone or plugin-style metering tools. [Official site / repo](https://www.minimeters.app/)
 - [**AudioLens**](https://github.com/SimZhou/vscode-audiolens) — VS Code extension for inspecting recorded audio with waveforms, spectrograms and measurements. [Official site / repo](https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens) · [Open VSX](https://open-vsx.org/extension/simzhou/audiolens)
+- [**FastMP3toMIDI**](https://fastmp3tomidi.com/mp3-to-midi-fl-studio/) — Browser-local MP3/WAV to MIDI converter with interactive piano roll, ghost-note cleanup, and DAW presets for FL Studio, Ableton Live, Logic Pro, and GarageBand (zero upload, free 20s preview).
 
 ## Open-Source DSP Plugins
 
