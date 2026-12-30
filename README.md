@@ -353,6 +353,7 @@ See the full guide: [PLUGIN_FRAMEWORKS_AND_APIS.md](PLUGIN_FRAMEWORKS_AND_APIS.m
 - [**DPF**](LINK_PAGES/dpf.md) — Cross-platform framework with LV2, VST2/3, and CLAP support. [Official site / repo](https://github.com/DISTRHO/DPF)
 - [**CLAP**](LINK_PAGES/clap.md) — Open plugin standard. [Official site / repo](https://github.com/free-audio/clap)
 - [**NIH-plug**](LINK_PAGES/nih-plug.md) — Rust-based plugin framework. [Official site / repo](https://github.com/robbert-vdh/nih-plug)
+- [**Blood ORNG**](https://bloodorng.com) — Open-source (MIT) framework for VST3 effects and small instruments in the Blood language, on Apple silicon Macs and x86-64 Linux. [Official site / repo](https://github.com/JalopyMusic/blood-orng)
 
 ## DSP Resources
 
