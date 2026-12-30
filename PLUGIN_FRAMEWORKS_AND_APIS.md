@@ -11,7 +11,7 @@ Back to the hub: [README.md](README.md)
 - [**DPF**](https://github.com/DISTRHO/DPF) — Cross-platform framework with LV2, VST2/3, and CLAP support.
 - [**CLAP**](https://github.com/free-audio/clap) — Open plugin standard by Bitwig and u-he.
 - [**NIH-plug**](https://github.com/robbert-vdh/nih-plug) — Rust-based plugin framework.
-- [**Blood ORNG**](https://github.com/JalopyMusic/blood-orng) — Open-source (MIT) framework for VST3 effects and small instruments in the Blood language, on Apple silicon Macs and x86-64 Linux.
+- [**Blood ORNG**](https://github.com/JalopyMusic/blood-orng) — Open-source (MIT) framework for VST3 effects and small instruments in the Blood language, on Mac and Linux.
 
 ## Build Tools & SDKs
 
